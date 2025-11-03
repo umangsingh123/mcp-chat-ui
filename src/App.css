@@ -1,0 +1,28 @@
+.App {
+    text-align: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .App-header {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    color: white;
+    backdrop-filter: blur(10px);
+  }
+  
+  .App-header h1 {
+    margin: 0;
+    font-size: 2rem;
+  }
+  
+  .App-header p {
+    margin: 0.5rem 0 0 0;
+    opacity: 0.9;
+  }
+  
+  main {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+  }

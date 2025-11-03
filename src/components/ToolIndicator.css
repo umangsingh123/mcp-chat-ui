@@ -1,0 +1,16 @@
+.tool-indicator {
+    padding: 0.5rem 1rem;
+    margin: 0 1rem 1rem 1rem;
+    background: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: #0066cc;
+    text-align: center;
+  }
+  
+  .tool-indicator.processing {
+    background: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+  }
